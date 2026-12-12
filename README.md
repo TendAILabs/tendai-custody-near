@@ -29,7 +29,7 @@ TendAI Custody is a patient-approved referral from a clinic to a hospital, with 
   "proof_url": "https://tendaicustody.app/onchain?desk=proof",
   "explorer": "https://testnet.nearblocks.io/address/rr191f8afd-contract.testnet",
   "repo": "https://github.com/TendAILabs/tendai-custody-near",
-  "license": "MIT",
+  "license": "All Rights Reserved",
   "data": "fictional"
 }
 ```
@@ -253,4 +253,4 @@ The same submitter also entered [TrueNav](https://truenav.app) in NEAR HACKATHON
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+All rights reserved. Proprietary. See `LICENSE`. Copyright 2026 TendAI Labs.
